@@ -139,14 +139,8 @@ jupyter notebook notebooks/S7_Version-Estudiante-Project-ConnectaTel.ipynb
 
 ## 👩‍💻 Autor
 
-**Tu Nombre** · Analista de datos en formación
-🔗 [LinkedIn](https://linkedin.com/in/TU_PERFIL) · ✉️ tu.correo@ejemplo.com
-
----
-
-## 📄 Licencia
-
-Este proyecto se distribuye bajo la licencia **MIT**. Consulta el archivo [`LICENSE`](LICENSE) para más detalles.
+**Juan Jose Rendon Estrada** · Analista de datos en formación
+🔗 [LinkedIn](https://linkedin.com/in/jose-rendon-3486a743a) · ✉️ Correo: jjrendone2054@gmail.com 
 
 ---
 
